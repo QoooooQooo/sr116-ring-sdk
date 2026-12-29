@@ -1,0 +1,45 @@
+# Proprietary third-party APK inputs & decompiled outputs (NEVER commit)
+input/
+work/
+*.apk
+*.xapk
+*.apks
+*.dex
+*.so
+
+# Local AI model weights & personal audio dumps
+*.onnx
+*.gguf
+*.bin
+*.wav
+*.ogg
+*.opusraw
+*.pcm
+*.db
+
+# Python virtualenv & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Flutter & Xcode build artifacts
+ringmind_app/build/
+ringmind_app/.dart_tool/
+ringmind_app/.flutter-plugins
+ringmind_app/.flutter-plugins-dependencies
+ringmind_app/.packages
+ringmind_app/ios/Pods/
+ringmind_app/ios/.symlinks/
+ringmind_app/ios/Flutter/ephemeral/
+ringmind_app/ios/Flutter/flutter_export_environment.sh
+ringmind_app/ios/Flutter/Generated.xcconfig
+ringmind_app/ios/Runner/GeneratedPluginRegistrant.*
+ringmind_app/android/.gradle/
+ringmind_app/android/local.properties
+*.mobileprovision
+
+# OS & IDE files
+.DS_Store
+.idea/
+*.iml

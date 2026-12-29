@@ -1,0 +1,54 @@
+name: ringmind_app
+description: "SR116 智能戒指纯离线 AI 伴侣 App（内建日历 / 习惯统计提醒 / 无障碍关怀 / T3 Code 语音遥控）"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+
+  # BLE hardware communication (SR116 Type 1 56FF & Type 2 6800)
+  flutter_blue_plus: ^2.3.16
+
+  # Local offline audio & ASR
+  sherpa_onnx: ^2.0.3
+  opus_dart: ^3.0.1
+  opus_flutter: ^3.0.3
+  just_audio: ^0.10.5
+
+  # Local persistence & preferences
+  sqflite: ^2.4.1
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.3
+
+  # Calendar, charts & formatting
+  table_calendar: ^3.3.0
+  fl_chart: ^1.3.2
+  intl: ^0.20.2
+  uuid: ^4.5.1
+
+  # Notifications, offline TTS accessibility, file import & audio export
+  flutter_local_notifications: ^23.2.0
+  flutter_tts: ^3.8.5
+  share_plus: ^13.3.0
+  file_picker: ^13.6.3
+
+  # T3 Code Server remote control client (LAN / Tailscale / Cloudflare Tunnel)
+  http: ^1.6.0
+  web_socket_channel: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.3.6
+
+flutter:
+  uses-material-design: true
